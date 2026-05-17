@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+@theme {
+  --breakpoint-tab: 600px;
+  --breakpoint-desktop: 1024px;
+}

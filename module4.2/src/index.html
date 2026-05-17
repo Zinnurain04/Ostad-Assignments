@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link href="./output.css" rel="stylesheet" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+  </head>
+  <body class="bg-neutral-950 text-neutral-200 font-sans">
+    <!-- Navbar  -->
+    <header
+      class="fixed top-0 left-0 w-full bg-neutral-950/80 border-b border-neutral-800 z-50"
+    >
+      <nav
+        class="max-w-6xl mx-auto py-4 px-6 flex items-center justify-between"
+      >
+        <h1 class="text-xl font-semibold tracking-wide">MyPortfolio</h1>
+
+        <ul class="hidden md:flex gap-8 text-sm font-medium">
+          <li>
+            <a href="#home" class="hover:text-white transition">Home</a>
+          </li>
+          <li>
+            <a href="#about" class="hover:text-white transition">About me</a>
+          </li>
+          <li>
+            <a href="#portfolio" class="hover:text-white transition"
+              >Portfolio</a
+            >
+          </li>
+          <li>
+            <a href="#services" class="hover:text-white transition">Services</a>
+          </li>
+          <li>
+            <a href="#contact" class="hover:text-white transition">Contact</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Hero Section  -->
+
+    <section
+      id="home"
+      class="min-h-screen flex justify-center items-center px-6 pt-20 text-center"
+    >
+      <div class="max-w-3xl">
+        <h2
+          class="text-4xl md:text-6xl font-extrabold mb-6 leading-tight bg-gradient-to-r from-indigo-500 to-cyan-500 bg-clip-text text-transparent"
+        >
+          Building Modern & Creative Digital Experience
+        </h2>
+
+        <p class="text-slate-600 mb-8 text-lg">
+          I design and develop vibrant, scalable, and user-friendly web
+          applications
+        </p>
+
+        <a
+          href="#portfolio"
+          class="px-6 py-3 bg-linear-to-r from-indigo-500 to-cyan-500 text-white rounded-lg font-medium shadow-lg hover:scale-105 transition"
+          >View my work</a
+        >
+      </div>
+    </section>
+
+    <!-- about section  -->
+
+    <section id="about" class="py-24 bg-neutral-900 px-6">
+      <div class="max-w-5xl mx-auto grid md:grid-cols-2 gap-12 items-center">
+        <div>
+          <h3 class="text-3xl font-semibold mb-6">About Me</h3>
+          <p class="text-neutral-400 leading-relaxed mb-4">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquid
+            repudiandae laudantium temporibus quaerat? Et numquam illo accusamus
+            pariatur sunt perferendis.
+          </p>
+          <p class="text-neutral-400 leading-relaxed">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi animi
+            accusamus natus.
+          </p>
+        </div>
+        <div class="h-72">
+          <img
+            src="./images/image.png"
+            alt=""
+            class="w-full h-full object-cover rounded-2xl"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio section  -->
+    <section id="portfolio" class="py-24 px-6">
+      <div class="max-w-6xl mx-auto">
+        <h3 class="text-3xl font-semibold mb-6 text-center">Portfolio</h3>
+
+        <div class="grid sm:grid-cols-2 md:grid-cols-3 gap-8">
+          <div
+            class="bg-neutral-900 rounded-2xl p-6 hover:scale-105 transition"
+          >
+            <div class="h-40 mb-2">
+              <img
+                src="./images/project_01.webp"
+                alt=""
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h4 class="text-lg font-semibold mb-2">Project One</h4>
+            <p class="text-neutral-400 text-sm">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            </p>
+          </div>
+          <div
+            class="bg-neutral-900 rounded-2xl p-6 hover:scale-105 transition"
+          >
+            <div class="h-40 mb-2">
+              <img
+                src="./images/project_2.webp"
+                alt=""
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h4 class="text-lg font-semibold mb-2">Project Two</h4>
+            <p class="text-neutral-400 text-sm">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            </p>
+          </div>
+          <div
+            class="bg-neutral-900 rounded-2xl p-6 hover:scale-105 transition"
+          >
+            <div class="h-40 mb-2">
+              <img
+                src="./images/project_3.jpg"
+                alt=""
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <h4 class="text-lg font-semibold mb-2">Project Tree</h4>
+            <p class="text-neutral-400 text-sm">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Service Section  -->
+    <section id="services" class="py-24 bg-neutral-900 px-6">
+      <div class="max-w-6xl mx-auto">
+        <h3 class="text-3xl font-semibold mb-12 text-center">Services</h3>
+
+        <div class="grid md:grid-cols-3 gap-8">
+          <div class="bg-indigo-700 p-8 rounded-2xl">
+            <h4 class="text-xl font-semibold mb-4">Web Development</h4>
+            <p class="text-neutral-400 text-sm">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis
+              id sed accusantium?
+            </p>
+          </div>
+          <div class="bg-cyan-700 p-8 rounded-2xl">
+            <h4 class="text-xl font-semibold mb-4">Web Development</h4>
+            <p class="text-neutral-400 text-sm">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis
+              id sed accusantium?
+            </p>
+          </div>
+          <div class="bg-purple-900 p-8 rounded-2xl">
+            <h4 class="text-xl font-semibold mb-4">Web Development</h4>
+            <p class="text-neutral-400 text-sm">
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. Corporis
+              id sed accusantium?
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- contact Section  -->
+
+    <section id="contact" class="py-24 px-6">
+      <div class="max-w-3xl mx-auto text-center">
+        <h3 class="text-3xl font-semibold mb-12">Contact</h3>
+
+        <form class="space-y-6">
+          <input
+            type="text"
+            placeholder="Your Name"
+            class="w-full px-4 py-3 bg-neutral-900 border border-neutral-800 rounded-lg focus:outline-none focus:border-white"
+          />
+          <input
+            type="email"
+            placeholder="Your Email"
+            class="w-full px-4 py-3 bg-neutral-900 border border-neutral-800 rounded-lg focus:outline-none focus:border-white"
+          />
+          <textarea
+            name=""
+            id=""
+            rows="5"
+            placeholder="Your Message"
+            class="w-full px-4 py-3 bg-neutral-900 border border-neutral-800 rounded-lg focus:outline-none focus:border-white"
+          ></textarea>
+
+          <button
+            type="submit"
+            class="px-6 py-3 bg-white text-black rounded-lg hover:bg-neutral-300 transition"
+          >
+            Send Message
+          </button>
+        </form>
+      </div>
+    </section>
+
+    <footer
+      class="py-6 border-t border-neutral-800 text-center text-sm text-neutral-500"
+    >
+      2026 MyPortFolio. All rights reserved.
+    </footer>
+  </body>
+</html>
